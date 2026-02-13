@@ -13,7 +13,7 @@
 
 A single-page terminal-style web app that mimics the iconic Bloomberg Terminal UI. It aggregates real-time market data and news through **AISA.one's unified API**, and generates AI-powered market briefs using the **Kimi K2.5** model — all routed through AISA's OpenAI-compatible endpoint.
 
-<img width="1613" height="1227" alt="screencapture-localhost-3000-2026-02-13-21_46_10" src="https://github.com/user-attachments/assets/dbec9dac-2c23-4b19-bcb0-097d08388004" />
+<img width="1613" height="1227" alt="A Bloomberg Terminal clone built as a news aggregator & stock tracker, powered by AISA.one APIs and the Kimi K2.5 model" src="https://github.com/user-attachments/assets/437f6172-02e4-4406-b43f-587018eb3012" />
 
 
 ### Key Features
